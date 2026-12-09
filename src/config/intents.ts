@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconCalendarPlus, IconCalendarOff, IconCreditCard } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,9 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/buchung-anlegen', label: { de: 'Buchung anlegen', en: 'Create booking' }, icon: IconCalendarPlus, description: 'Mitarbeiter erfassen eine Raumbuchung mit Zeitraum, Mieterdaten und Mietpreis.' },
+  { path: '/intents/buchung-absagen', label: { de: 'Buchung absagen', en: 'Cancel booking' }, icon: IconCalendarOff, description: 'Eine gebuchte Buchung wird abgesagt, damit der Zeitraum wieder frei ist.' },
+  { path: '/intents/zahlung-verbuchen', label: { de: 'Zahlung verbuchen', en: 'Record payment' }, icon: IconCreditCard, description: 'Eine Buchung mit offener Kartenzahlung wird als bezahlt markiert.' },
   // </custom:intents>
 ];
 
@@ -52,7 +56,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
