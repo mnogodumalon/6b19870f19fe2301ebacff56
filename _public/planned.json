@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "raum-buchen",
+      "component": "designed/RaumBuchen",
+      "title": "Raum im Bürgerhaus buchen",
+      "endpoints": [
+        {
+          "entity": "raeume",
+          "op": "list",
+          "fields": [
+            "bezeichnung",
+            "foto",
+            "groesse_qm",
+            "bestuhlung",
+            "ausstattung",
+            "veranstaltungsarten",
+            "lageplan",
+            "letzte_reinigung",
+            "stundensatz",
+            "hausmeister_vorname",
+            "hausmeister_nachname",
+            "hausmeister_telefon",
+            "hausmeister_email",
+            "hausverwaltung_webseite"
+          ]
+        },
+        {
+          "entity": "buchungen",
+          "op": "list",
+          "fields": [
+            "raum",
+            "beginn",
+            "ende",
+            "buchungsstatus"
+          ],
+          "scope": "r.v_buchungsstatus == 'gebucht'",
+          "scope_description": "Buchungsstatus ist „Gebucht“",
+          "max_records": 500
+        },
+        {
+          "entity": "buchungen",
+          "op": "create",
+          "fields": [
+            "raum",
+            "beginn",
+            "ende",
+            "mietdauer_stunden",
+            "vorname",
+            "nachname",
+            "verein",
+            "verein_webseite",
+            "email",
+            "telefon",
+            "anlass"
+          ],
+          "preset_fields": {
+            "buchungsstatus": "gebucht",
+            "zahlstatus": "offen"
+          },
+          "typed": [
+            "beginn",
+            "ende",
+            "mietdauer_stunden",
+            "vorname",
+            "nachname",
+            "verein",
+            "verein_webseite",
+            "email",
+            "telefon"
+          ]
+        }
+      ]
+    }
+  ]
+}

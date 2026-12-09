@@ -1,0 +1,25 @@
+{
+  "RaeumeDialog.tsx": {
+    "bezeichnung": "z. B. Großer Saal",
+    "groesse_qm": "z. B. 80",
+    "letzte_reinigung": "Wann wurde gereinigt?",
+    "stundensatz": "z. B. 25",
+    "hausmeister_vorname": "z. B. Thomas",
+    "hausmeister_nachname": "z. B. Becker",
+    "hausmeister_email": "z. B. hausmeister@buergerhaus.de",
+    "hausverwaltung_webseite": "z. B. https://www.hausverwaltung.de"
+  },
+  "BuchungenDialog.tsx": {
+    "raum": "Welcher Raum?",
+    "beginn": "Wann beginnt die Buchung?",
+    "ende": "Wann endet die Buchung?",
+    "mietdauer_stunden": "z. B. 4",
+    "mietpreis": "z. B. 120",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "verein": "z. B. Gesangverein Eintracht",
+    "verein_webseite": "z. B. https://verein.de",
+    "email": "z. B. anna@beispiel.de",
+    "anlass": "Was wird gefeiert oder veranstaltet?"
+  }
+}

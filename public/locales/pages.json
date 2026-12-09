@@ -1,0 +1,24 @@
+{
+  "pages": {
+    "en": {
+      "Abgesagt": "Cancelled",
+      "Abgesagte Buchungen": "Cancelled bookings",
+      "Absagen": "Cancel",
+      "Aktuell steht keine Buchung an.": "No bookings at the moment.",
+      "Alle Buchungen sind bezahlt.": "All bookings are paid.",
+      "Als Nächstes: {0} am {1} ({2}).": "Next: {0} on {1} ({2}).",
+      "Bezahlt": "Paid",
+      "Buchung": "Booking",
+      "Buchung absagen": "Cancel booking",
+      "Heute: {0} — {1} im Haus.": "Today: {0} — {1} in the building.",
+      "Keine abgesagten Buchungen.": "No cancelled bookings.",
+      "Keine kommenden Buchungen.": "No upcoming bookings.",
+      "Kommende Buchungen": "Upcoming bookings",
+      "Neue Buchung": "New booking",
+      "Offene Zahlung": "Outstanding payment",
+      "Offene Zahlungen": "Outstanding payments",
+      "Zahlung verbuchen": "Record payment"
+    }
+  },
+  "v": 1
+}
